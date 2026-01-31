@@ -1,0 +1,36 @@
+[
+  {
+    "id": "e5aa5c8e-fdad-44ab-b71c-7563724c1bd3",
+    "sku": "SAMS-225GB-003",
+    "name": "hakuna",
+    "description": "stskdring",
+    "category": "kjshda s",
+    "brand": "ksd s",
+    "price": 0.0,
+    "currency": "INR",
+    "discount_percent": 1,
+    "stock": 0,
+    "is_active": false,
+    "rating": 1.0,
+    "tags": [
+      "string"
+    ],
+    "image_urls": [
+      "https://example.com/"
+    ],
+    "dimensions_cm": {
+      "length": 1.0,
+      "width": 1.0,
+      "height": 1.0
+    },
+    "seller": {
+      "seller_id": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+      "name": "string",
+      "email": "support@samsungindia.in",
+      "website": "https://www.samsungindia.in/"
+    },
+    "created_at": "2026-01-31T08:39:31.850000Z",
+    "final_price": 0.0,
+    "item_volume": 1.0
+  }
+]
